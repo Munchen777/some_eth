@@ -1,0 +1,10 @@
+
+shuffle_accs: true
+
+delay_before_start:
+  min: 0
+  max: 0
+
+delay_between_accs:
+  min: 0
+  max: 0
